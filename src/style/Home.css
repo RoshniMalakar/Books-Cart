@@ -1,0 +1,74 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.home_page {
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(238, 253, 238);
+}
+.home_page h1 {
+  margin: 0px;
+  padding-bottom: 30px;
+}
+.home_main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+.card {
+  border: 1px solid rgb(206, 206, 206);
+  color: black;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card .image {
+  text-align: center;
+}
+.card img {
+  width: 150px;
+  height: 200px;
+}
+.card .card-body {
+  text-align: left;
+  padding: 10px;
+  color: black;
+}
+.card .card-body .price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0px 0px 0px;
+}
+.card .card-body .price p {
+  font-weight: bold;
+}
+.card .card-body .price button {
+  background-color: yellow;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.card .card-body .price button:active {
+  box-shadow: 0 0 10px yellow;
+}
+@media screen and (max-width: 900px) {
+  .home_main {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 600px) {
+  .home_main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media screen and (max-width: 450px) {
+  .home_main {
+    grid-template-columns: 1fr;
+  }
+}

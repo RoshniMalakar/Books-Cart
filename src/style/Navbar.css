@@ -1,0 +1,15 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 50px;
+  background-color: rgb(8, 2, 9);
+}
+.navbar .tag {
+  color: white;
+  text-decoration: none;
+}

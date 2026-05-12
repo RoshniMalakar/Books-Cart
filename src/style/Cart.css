@@ -1,0 +1,112 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.cart_page {
+  padding: 20px;
+  background-color: rgb(247, 247, 226);
+}
+.cart_page h1 {
+  margin: 0px;
+  padding-bottom: 30px;
+  text-decoration: underline;
+}
+.cart_main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+.cart_card {
+  border: 1px solid rgb(206, 206, 206);
+  color: black;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.cart_card .image {
+  text-align: center;
+}
+.cart_card img {
+  width: 150px;
+  height: 200px;
+}
+.cart_card .card-body {
+  padding: 10px;
+  text-align: left;
+}
+.cart_card .card-body .quantity {
+  display: flex;
+  gap: 10px;
+  margin: 5px 0px;
+}
+.cart_card .card-body .quantity button {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+.cart_card .card-body .quantity button:active {
+  background-color: black;
+  color: white;
+}
+.cart_card .card-body .btns {
+  margin-top: 5px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.cart_card .card-body .btns .buy_btn {
+  background-color: yellow;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: none;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.cart_card .card-body .btns .buy_btn:active {
+  box-shadow: 0 0 10px yellow;
+}
+.cart_card .card-body .btns .rfc {
+  padding: 7px 9px;
+  border-radius: 5px;
+  border: 1px solid black;
+  background-color: white;
+}
+.cart_card .card-body .btns .rfc:active {
+  background-color: black;
+  color: white;
+}
+.cart_price {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+.cart_price .total {
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  width: fit-content;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 20px;
+}
+@media screen and (max-width: 900px) {
+  .cart_main {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .cart_card .card-body .btns {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .cart_main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media screen and (max-width: 450px) {
+  .cart_main {
+    grid-template-columns: 1fr;
+  }
+}
